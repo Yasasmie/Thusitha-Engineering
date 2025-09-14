@@ -1,0 +1,92 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Hero Section */
+.hero {
+    background: url('assets/homePageCoverPhoto.webp') no-repeat center center/cover;
+    height: 105vh;
+    position: relative;}
+
+/* Checkout Content Styles */
+.checkout-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.checkout-content {
+    background: rgba(0, 0, 0, 0.6); 
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 50%;
+    color: white;
+}
+
+/* Billing Details */
+.billing-details h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 28px;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* Form Container */
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-size: 16px;
+    color: #ddd;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.8);
+    color: #000;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #FF9400;
+    box-shadow: 0 0 5px rgba(255, 148, 0, 0.5);
+}
+
+/* Place Order Button */
+.checkout-btn {
+    display: inline-block;
+    background: #FF9400;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+    width: 100%;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.checkout-btn:hover {
+    background: rgba(0, 0, 0, 0.6); 
+}
+
+
+
+
